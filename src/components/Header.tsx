@@ -8,12 +8,16 @@ export default function Header() {
     <header className="site-header">
       <div className="header-container">
 
-        <Link href="/" className="logo-link" aria-label="Cunha Business Group">
+        <Link
+          href="#inicio"
+          className="logo-link"
+          aria-label="Cunha Business Group"
+        >
           <Image
             src="/logo/logo-cunha-business-group.png"
             alt="Cunha Business Group"
-            width={150}
-            height={60}
+            width={280}
+            height={95}
             priority
             className="logo"
           />
@@ -24,6 +28,7 @@ export default function Header() {
           <Link href="#solucoes">Soluções</Link>
           <Link href="#processo">Como funciona</Link>
           <Link href="#empresa">A empresa</Link>
+
           <Link href="#contato" className="nav-cta">
             Fale conosco
           </Link>
