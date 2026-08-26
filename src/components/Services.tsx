@@ -1,66 +1,127 @@
-﻿const services = [
+﻿"use client";
+
+import {
+  BarChart3,
+  BrainCircuit,
+  Boxes,
+  Factory,
+  Network,
+  ShoppingCart,
+  Workflow,
+} from "lucide-react";
+
+const services = [
   {
+    icon: BarChart3,
     number: "01",
     title: "Inteligência Empresarial",
-    text: "Transformamos informações da operação em uma visão mais clara para apoiar decisões.",
+    description:
+      "Transformamos informações dispersas em uma visão mais clara do negócio, apoiando decisões com dados e evidências.",
   },
   {
+    icon: BrainCircuit,
     number: "02",
     title: "Análise de Dados",
-    text: "Identificamos padrões, desvios e oportunidades que podem passar despercebidos.",
+    description:
+      "Identificamos padrões, desvios e oportunidades que podem passar despercebidos na análise tradicional.",
   },
   {
+    icon: ShoppingCart,
     number: "03",
     title: "Compras e Fornecedores",
-    text: "Analisamos compras, preços, fornecedores e oportunidades de negociação.",
+    description:
+      "Analisamos compras, condições comerciais e fornecedores para identificar oportunidades de melhoria e negociação.",
   },
   {
+    icon: Boxes,
     number: "04",
     title: "Estoque",
-    text: "Buscamos oportunidades relacionadas a excesso, ruptura, giro e capital parado.",
+    description:
+      "Buscamos sinais de excesso, falta, baixa movimentação e outras situações que podem comprometer o capital da empresa.",
   },
   {
+    icon: Workflow,
     number: "05",
     title: "Processos",
-    text: "Mapeamos processos para identificar gargalos, retrabalho e ineficiências.",
+    description:
+      "Mapeamos processos para encontrar gargalos, retrabalho, desperdícios e oportunidades de simplificação.",
   },
   {
+    icon: Network,
     number: "06",
+    title: "Eficiência Operacional",
+    description:
+      "Conectamos dados e operação para ajudar a empresa a enxergar onde recursos, tempo e dinheiro podem estar sendo desperdiçados.",
+  },
+  {
+    icon: Factory,
+    number: "07",
     title: "Tecnologia e IA",
-    text: "Utilizamos tecnologia e inteligência artificial como ferramentas para ampliar a análise.",
+    description:
+      "Utilizamos tecnologia, automação e inteligência artificial como ferramentas para ampliar a capacidade de análise.",
   },
 ];
 
 export default function Services() {
   return (
-    <section className="section" id="solucoes">
+    <section id="solucoes" className="services-section">
       <div className="container">
-        <div className="section-header">
-          <span className="section-label">O que fazemos</span>
+        <div className="services-header">
+          <div className="section-label">
+            <span />
+            O QUE FAZEMOS
+          </div>
 
-          <h2 className="section-title">
-            Inteligência aplicada à{" "}
-            <span className="gold">operação.</span>
-          </h2>
+          <div className="services-heading">
+            <h2>
+              Inteligência aplicada
+              <span> ao negócio.</span>
+            </h2>
 
-          <p className="section-description">
-            Não somos apenas uma empresa de software. Conectamos tecnologia,
-            dados, processos e operação para encontrar oportunidades.
-          </p>
+            <p>
+              A Cunha Business Group combina tecnologia, dados, processos e
+              experiência operacional para encontrar oportunidades e apoiar
+              decisões mais inteligentes.
+            </p>
+          </div>
         </div>
 
         <div className="services-grid">
-          {services.map((service) => (
-            <article className="service-card" key={service.number}>
-              <span className="service-number">{service.number}</span>
+          {services.map((service) => {
+            const Icon = service.icon;
 
-              <h3>{service.title}</h3>
+            return (
+              <article className="service-card" key={service.number}>
+                <div className="service-card-top">
+                  <span className="service-number">
+                    {service.number}
+                  </span>
 
-              <p>{service.text}</p>
+                  <div className="service-icon">
+                    <Icon size={22} strokeWidth={1.5} />
+                  </div>
+                </div>
 
-              <div className="service-arrow">↗</div>
-            </article>
-          ))}
+                <h3>{service.title}</h3>
+
+                <p>{service.description}</p>
+
+                <div className="service-card-footer">
+                  <span>INTELIGÊNCIA EMPRESARIAL</span>
+                  <span className="service-arrow">↗</span>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <div className="services-bottom">
+          <span className="services-bottom-line" />
+
+          <p>
+            Não oferecemos apenas tecnologia.
+            <strong> Entendemos o negócio para aplicar a tecnologia onde ela realmente importa.</strong>
+          </p>
         </div>
       </div>
     </section>
