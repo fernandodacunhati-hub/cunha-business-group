@@ -3,10 +3,9 @@
 import Image from "next/image";
 import { useState } from "react";
 import {
-  Activity, ArrowDownRight, ArrowRight, ArrowUpRight, Bot, Boxes,
-  Braces, Building2, Check, ChevronRight, CircleDot, Code2, Cpu,
-  Database, Globe2, Layers3, Mail, Menu, MessageSquareText, Monitor,
-  Network, Play, Radar, ScanLine, ShieldCheck, Smartphone, Sparkles,
+  Activity, ArrowRight, ArrowUpRight, Bot, Check, ChevronRight,
+  CircleDot, Code2, Cpu, Database, Globe2, Layers3, Mail, Menu,
+  Monitor, Network, Radar, ShieldCheck, Smartphone, Sparkles,
   Workflow, X, Zap
 } from "lucide-react";
 
