@@ -6,13 +6,14 @@ import {
   Activity, ArrowRight, ArrowUpRight, Bot, Check, ChevronRight,
   CircleDot, Code2, Cpu, Database, Globe2, Layers3, Mail, Menu,
   Monitor, Network, Radar, ShieldCheck, Smartphone, Sparkles,
-  Workflow, X, Zap
+  Workflow, X, Zap, Landmark
 } from "lucide-react";
 
 const tools = [
   { id:"01", detail:"Sites institucionais, páginas de campanha, landing pages, catálogos e portais responsivos, com estrutura pensada para apresentar sua marca e facilitar o contato com clientes.", deliver:"Estrutura de páginas · Design responsivo · Formulários de contato · Integração com canais comerciais", forWho:"Empresas, profissionais, lojas e negócios que precisam fortalecer sua presença online.", icon:Globe2, title:"Sites e presença digital", desc:"Presença digital profissional para marcas, empresas, produtos e serviços.", tags:["Sites institucionais","Landing pages","Portais","Catálogos digitais"], examples:["Portal Cunha Business Group","Presença digital Uruguay Nutri"], state:"SERVIÇO DISPONÍVEL", live:true },
   { id:"02", detail:"Aplicações acessadas pelo navegador ou instaladas como PWA, com experiências específicas para clientes, colaboradores e administradores.", deliver:"Área do usuário · Cadastro e autenticação · Painel administrativo · Agendamentos · Gestão de solicitações", forWho:"Negócios que precisam digitalizar serviços, atendimento ou operações internas.", icon:Smartphone, title:"Aplicativos e plataformas", desc:"Aplicações web responsivas para clientes, equipes e operações de negócio.", tags:["Aplicativos web","PWA","Área do cliente","Painéis administrativos"], examples:["Jardim Fácil Floripa","Pintou Trampo — conceito de plataforma"], state:"PROJETOS E PROTÓTIPOS" },
-  { id:"03", detail:"Plataformas sob medida para organizar cadastros, clientes, tarefas, processos e informações em um único ambiente, com possibilidade de evolução por módulos.", deliver:"CRM e pipeline · Gestão operacional · Banco de dados · APIs · Relatórios e permissões", forWho:"Empresas que usam planilhas ou processos dispersos e querem centralizar sua operação.", icon:Code2, title:"Sistemas e SaaS sob medida", desc:"Sistemas próprios para organizar processos, integrar dados e simplificar rotinas.", tags:["Sistemas de gestão","CRM","ERP sob medida","APIs e integrações"], examples:["Prospect.AI / Cunha Prospect Pro","SEPLAN Inteligente — conceito"], state:"DESENVOLVIMENTO" },
+  { id:"03", detail:"Plataformas sob medida para organizar cadastros, clientes, tarefas, processos e informações em um único ambiente, com possibilidade de evolução por módulos.", deliver:"CRM e pipeline · Gestão operacional · Banco de dados · APIs · Relatórios e permissões", forWho:"Empresas que usam planilhas ou processos dispersos e querem centralizar sua operação.", icon:Code2, title:"Sistemas e SaaS sob medida", desc:"Sistemas próprios para organizar processos, integrar dados e simplificar rotinas.", tags:["Sistemas de gestão","CRM","ERP sob medida","APIs e integrações"], examples:["Prospect.AI / Cunha Prospect Pro"], state:"DESENVOLVIMENTO" },
+  { id:"09", detail:"Software de inteligência para gestão pública, concebido para reunir informações sobre recursos, receitas, despesas e execução orçamentária em uma visão clara e organizada. O Radar de Gestão Pública de Recursos e Gastos tem como proposta apoiar o acompanhamento, a fiscalização e a tomada de decisão com dados.", deliver:"Painéis de receitas e despesas · Monitoramento de recursos públicos · Indicadores de execução orçamentária · Alertas e acompanhamento · Relatórios gerenciais", forWho:"Prefeituras, secretarias, gestores públicos, equipes de planejamento, controle e acompanhamento de gastos.", icon:Landmark, title:"Softwares — Gestão pública", desc:"Soluções de software para acompanhamento, transparência e inteligência na gestão de recursos públicos.", tags:["Gestão pública","Recursos e gastos","Radar de indicadores","Controle e acompanhamento"], examples:["SEPLAN — Radar de Gestão Pública de Recursos e Gastos"], state:"PROJETO EM DESENVOLVIMENTO" },
   { id:"04", detail:"Assistentes inteligentes para apoiar atendimento, responder dúvidas com contexto, organizar informações e acelerar tarefas de criação e análise.", deliver:"Assistente conversacional · Base de conhecimento · Geração de textos · Classificação de solicitações · Integração com canais", forWho:"Equipes comerciais, atendimento, criadores de conteúdo e operações com tarefas repetitivas.", icon:Bot, title:"Inteligência artificial", desc:"Assistentes e ferramentas inteligentes que ampliam a capacidade de atendimento, criação e análise.", tags:["Agentes de IA","Assistentes virtuais","IA generativa","WhatsApp"], examples:["Cunha Creator AI","Uruguay Nutri AI"], state:"EM EVOLUÇÃO" },
   { id:"05", detail:"Painéis de acompanhamento e ferramentas analíticas que transformam dados disponíveis em indicadores, alertas e informações mais fáceis de interpretar.", deliver:"Dashboards · Indicadores de desempenho · Monitoramento · Análise comparativa · Relatórios", forWho:"Gestores, equipes comerciais e pessoas que precisam acompanhar resultados e cenários.", icon:Radar, title:"Dados e inteligência de mercado", desc:"Dashboards, indicadores, monitoramento e análise para apoiar decisões.", tags:["Dashboards","BI","Alertas","Análise técnica"], examples:["Cunha Trading Intelligence","Inteligência comercial do Prospect.AI"], state:"PROJETOS EM EVOLUÇÃO" },
   { id:"06", detail:"Fluxos que conectam formulários, bancos de dados, sistemas e canais de comunicação para reduzir atividades manuais e manter processos organizados.", deliver:"Integração entre plataformas · Notificações automáticas · Rotinas programadas · Sincronização de dados · Fluxos de aprovação", forWho:"Negócios que repetem tarefas administrativas, comerciais ou de atendimento.", icon:Workflow, title:"Automações e integrações", desc:"Fluxos que conectam ferramentas, reduzem tarefas manuais e dão continuidade aos processos.", tags:["Automação de processos","WhatsApp","Integração de sistemas","Notificações"], examples:["Fluxos de prospecção automatizada","Automação comercial Uruguay Nutri"], state:"PROJETOS E EXPERIMENTOS" },
@@ -21,7 +22,7 @@ const tools = [
 ];
 
 const stats = [
-  { value:"08", label:"frentes de desenvolvimento" },
+  { value:"09", label:"frentes de desenvolvimento" },
   { value:"WEB + AI", label:"tecnologias conectadas" },
   { value:"END-TO-END", label:"da ideia à aplicação" },
 ];
@@ -36,10 +37,11 @@ const capabilities = [
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeFilter, setActiveFilter] = useState("Todas");
-  const filters = ["Todas","Web e aplicativos","Sistemas e SaaS","IA e automação","Dados e BI","Conteúdo digital"];
+  const filters = ["Todas","Web e aplicativos","Sistemas e SaaS","Softwares","IA e automação","Dados e BI","Conteúdo digital"];
   const categories: Record<string,string[]> = {
     "Web e aplicativos":["01","02"],
     "Sistemas e SaaS":["03"],
+    "Softwares":["09"],
     "IA e automação":["04","06"],
     "Dados e BI":["05"],
     "Conteúdo digital":["07","08"],
@@ -53,7 +55,7 @@ export default function Home() {
       <header className="topbar">
         <div className="topbar-inner">
           <a href="#inicio" className="brand" aria-label="Cunha Business Group — início">
-            <Image src="/logo/logo-cunha-business-group.png" alt="Cunha Business Group" width={330} height={136} priority />
+            <Image src="/logo/logo-cunha-business-group.png" alt="Cunha Business Group" width={390} height={160} priority />
           </a>
           <nav className={menuOpen ? "main-nav nav-open" : "main-nav"}>
             <a href="#ferramentas" onClick={()=>setMenuOpen(false)}>Ferramentas</a>
@@ -126,7 +128,7 @@ export default function Home() {
 
       <section className="contact-section" id="contato"><div className="container contact-panel"><div className="contact-orbit"><div/><div/><div/><Zap size={32}/></div><div className="contact-content"><div className="eyebrow"><span className="eyebrow-line"/> VAMOS CONSTRUIR?</div><h2>Seu próximo projeto<br/><span>começa com uma conversa.</span></h2><p>Conte o que você precisa desenvolver. Vamos entender o desafio e avaliar a melhor solução tecnológica.</p><a className="button-primary" href="mailto:cunhabusinessgroup@gmail.com?subject=Projeto%20-%20Cunha%20Business%20Group">Falar com a equipe <Mail size={17}/></a><div className="contact-email"><Mail size={15}/> cunhabusinessgroup@gmail.com</div></div></div></section>
 
-      <footer className="site-footer"><div className="container footer-inner"><div className="footer-brand"><Image src="/logo/logo-cunha-business-group.png" alt="Cunha Business Group" width={220} height={92}/><span>TECHNOLOGY · DATA · INTELLIGENCE</span></div><div className="footer-links"><a href="#ferramentas">Ferramentas</a><a href="#metodo">Como trabalhamos</a><a href="#empresa">A empresa</a><a href="#contato">Contato</a></div><div className="footer-copy">© {new Date().getFullYear()} CUNHA BUSINESS GROUP<br/>Todos os direitos reservados.</div></div></footer>
+      <footer className="site-footer"><div className="container footer-inner"><div className="footer-brand"><Image src="/logo/logo-cunha-business-group.png" alt="Cunha Business Group" width={260} height={108}/><span>TECHNOLOGY · DATA · INTELLIGENCE</span></div><div className="footer-links"><a href="#ferramentas">Ferramentas</a><a href="#metodo">Como trabalhamos</a><a href="#empresa">A empresa</a><a href="#contato">Contato</a></div><div className="footer-copy">© {new Date().getFullYear()} CUNHA BUSINESS GROUP<br/>Todos os direitos reservados.</div></div></footer>
     </main>
   );
 }
