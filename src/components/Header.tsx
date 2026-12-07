@@ -25,7 +25,8 @@ export default function Header() {
 
         <nav className="navigation">
           <Link href="#inicio">Início</Link>
-          <Link href="#solucoes">Soluções</Link>
+          <Link href="#solucoes">Serviços</Link>
+          <Link href="#ferramentas">Ferramentas</Link>
           <Link href="#processo">Como funciona</Link>
           <Link href="#empresa">A empresa</Link>
 
