@@ -1,6 +1,7 @@
 ﻿import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Problem from "@/components/Problem";
+import ToolsCatalog from "@/components/ToolsCatalog";
 import Services from "@/components/Services";
 import Process from "@/components/Process";
 import Industries from "@/components/Industries";
@@ -21,6 +22,7 @@ export default function Home() {
         <Hero />
         <Problem />
         <Services />
+        <ToolsCatalog />
         <Process />
         <Industries />
         <Differentials />
