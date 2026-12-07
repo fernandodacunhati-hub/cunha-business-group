@@ -3,8 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Cunha Business Group | Tecnologia, IA e Desenvolvimento",
-  description:
-    "Transformamos dados em decisões e decisões em resultados. Inteligência empresarial aplicada a processos, compras, estoque, operações e tecnologia.",
+  description:\n    "Desenvolvimento de sites, aplicativos, sistemas, plataformas, inteligência artificial e automações. Cunha Business Group — tecnologia, dados e inteligência.",
 };
 
 export default function RootLayout({
